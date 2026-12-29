@@ -1,5 +1,7 @@
 # Pocket Claude
 
+> Part of the [**Wireless Scope suite**](https://github.com/b-3llum/wireless-scope-suite) (companion device).
+
 Chat with Claude from an M5Stack Cardputer or Cardputer ADV, over Wi-Fi or a phone's hotspot.
 
 ## Part of the Wireless Scope suite
